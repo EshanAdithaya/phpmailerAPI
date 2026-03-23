@@ -17,11 +17,11 @@ class EmailSender {
     private function configureMailer($config) {
         // SMTP Configuration
         $this->mailer->isSMTP();
-        $this->mailer->Host = $config['smtp.gmail.com'];
-        $this->mailer->SMTPAuth = $config['true'];
-        $this->mailer->Username = $config['crystesoftware@gmail.com'];
-        $this->mailer->Password = $config['nqro pynm rurp wmyu'];
-        $this->mailer->Port = $config['587'];
+        $this->mailer->Host = $config['smtp_host'];
+        $this->mailer->SMTPAuth = $config['smtp_auth'];
+        $this->mailer->Username = $config['smtp_user'];
+        $this->mailer->Password = $config['smtp_password'];
+        $this->mailer->Port = $config['smtp_port'];
 
         // Email Settings
         $this->mailer->setFrom($config['from_email'], $config['from_name']);
